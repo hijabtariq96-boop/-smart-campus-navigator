@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Campus Navigator | Emerson University Multan</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="nav"><a class="brand" href="#home"><b>Smart Campus Navigator</b><small>Emerson University Multan</small></a>
+<nav><a href="#home">Home</a><a href="#route">Map &amp; Route</a><a href="#directory">Directory</a><a href="#about">About</a></nav></header>
+<section id="home" class="hero"><div class="hero-text"><p class="eyebrow">Learn · Innovate · Grow</p>
+<h1><i>Welcome to</i><br>Emerson University <span>Multan</span></h1>
+<p>Find departments, offices, halls, grounds and facilities across campus, with photos, room details and walking routes.</p>
+<a class="btn gold" href="#route">Open Route Finder</a> <a class="btn ghost" href="#directory">Browse Locations</a></div>
+<div class="hero-img"></div></section>
+<section class="stats" id="stats"></section>
+<section id="route" class="wrap"><h2>Campus Route Finder</h2><p class="sub">Choose a start and destination to see distance, walking time and the route on the map.</p>
+<div class="grid2"><div class="card"><label>Starting point<select id="from"></select></label><label>Destination<select id="to"></select></label>
+<button class="btn gold" id="go">Show Route</button> <button class="btn ghost dark" id="reset">Reset</button><div id="result" class="result">Select two locations to begin.</div></div>
+<div id="map"></div></div></section>
+<section id="directory" class="wrap"><h2>Campus Directory</h2><p class="sub">Search by department, office, room or facility.</p>
+<input id="q" placeholder="Search departments, offices, rooms, facilities..."><div id="chips" class="chips"></div><div id="cards" class="cards"></div></section>
+<section id="about" class="wrap about"><h2>About Smart Campus Navigator</h2>
+<p>A student-built campus guide for Emerson University Multan. Location details come from floor-wise surveys of each department and are stored in <code>campus-data.json</code>. The site uses HTML, CSS, JavaScript, Leaflet and OpenStreetMap, plus a small C++ tool (<code>navigator.cpp</code>) for distance calculations.</p>
+<p class="note">Some room numbers, floors and map positions are still being verified. Fields marked "Not confirmed yet" will be updated.</p></section>
+<footer>Smart Campus Navigator · Emerson University Multan</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script><script src="script.js"></script></body></html>
